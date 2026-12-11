@@ -1,0 +1,66 @@
+{
+ "cream-brake": {
+  "w": 155,
+  "h": 119
+ },
+ "cream-straight": {
+  "w": 155,
+  "h": 120
+ },
+ "cream-turnL": {
+  "w": 214,
+  "h": 122
+ },
+ "cream-turnR": {
+  "w": 214,
+  "h": 123
+ },
+ "red-brake": {
+  "w": 153,
+  "h": 118
+ },
+ "red-straight": {
+  "w": 153,
+  "h": 116
+ },
+ "red-turnL": {
+  "w": 212,
+  "h": 118
+ },
+ "red-turnR": {
+  "w": 213,
+  "h": 118
+ },
+ "silver-brake": {
+  "w": 153,
+  "h": 117
+ },
+ "silver-straight": {
+  "w": 152,
+  "h": 117
+ },
+ "silver-turnL": {
+  "w": 207,
+  "h": 119
+ },
+ "silver-turnR": {
+  "w": 207,
+  "h": 118
+ },
+ "teal-brake": {
+  "w": 143,
+  "h": 126
+ },
+ "teal-straight": {
+  "w": 144,
+  "h": 126
+ },
+ "teal-turnL": {
+  "w": 198,
+  "h": 128
+ },
+ "teal-turnR": {
+  "w": 198,
+  "h": 127
+ }
+}
